@@ -208,7 +208,7 @@ print(me)
 
 <div align="center">
 
-## 💙 "Technology is best when it brings people together."
+## "Technology is best when it brings people together."
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=000000"/>
 
