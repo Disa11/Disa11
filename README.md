@@ -1,215 +1,100 @@
-<!-- ========================= -->
-<!--       DAVID KNAUTH        -->
-<!-- ========================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=000000&text=David%20Steven%20Knauth&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Electronic%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=58"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:8b5cf6,50:d946ef,100:06b6d4&section=header&text=Disa11&fontSize=64&fontColor=fafafa&fontAlignY=36&desc=Tu%20visi%C3%B3n%2C%20construida%20con%20precisi%C3%B3n.&descSize=20&descAlignY=58&animation=fadeIn" alt="Disa11 — Tu visión, construida con precisión." width="100%"/>
 
-</div>
+<a href="https://disa11.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://disa11.dev/brand/lockup-horizontal-color-fondo-oscuro.svg">
+    <img src="https://disa11.dev/brand/lockup-horizontal-color-fondo-claro.svg" alt="Logo de Disa11" height="72">
+  </picture>
+</a>
 
-<div align="center">
+### Steven Knauth · Ingeniero Electrónico y desarrollador full-stack en Managua, Nicaragua 🇳🇮
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&pause=1000&color=000000&center=true&vCenter=true&width=900&lines=Electronic+Engineer;Developer;Machine+Learning+Enthusiast;Linux+Power+User;Flutter+Developer;Python+Developer;React+Developer)](https://git.io/typing-svg)
+<a href="https://disa11.dev"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=640&lines=Sitios+web+r%C3%A1pidos+con+Next.js;Apps+m%C3%B3viles+con+Flutter;Bots+de+atenci%C3%B3n+con+IA;Hardware+e+IoT+con+ESP32;Software+con+respaldo+de+ingenier%C3%ADa." alt="Desarrollo web, apps móviles, bots con IA e IoT"/></a>
+
+<a href="https://disa11.dev"><img src="https://img.shields.io/badge/disa11.dev-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sitio web"/></a>
+<a href="https://disa11.dev/contact"><img src="https://img.shields.io/badge/Cotiza_tu_proyecto-d946ef?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Cotiza tu proyecto"/></a>
+<a href="mailto:hello@disa11.dev"><img src="https://img.shields.io/badge/hello@disa11.dev-06b6d4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correo"/></a>
 
 </div>
 
 ---
 
-# 👋 Hello World!
+## 🐾 Sobre mí
 
-```python
-class David:
+Soy **Steven**, Ingeniero Electrónico y desarrollador full-stack. Con la marca **Disa11** ayudo a negocios, emprendedores y empresas a crecer con tecnología a la medida, desde el sitio web hasta el sensor conectado.
 
-    def __init__(self):
-        self.name = "David Steven Knauth"
-        self.country = "Nicaragua 🇳🇮"
+- 🔭 **Hoy:** construyo sitios en Next.js, apps en Flutter y sistemas con IA e IoT para clientes en Nicaragua y Latinoamérica.
+- ⚡ **Mi diferencia:** entiendo tanto el software como el hardware. El mismo responsable técnico se encarga de la web, la app, la nube y el microcontrolador.
+- 📍 **Dónde:** presencial en Managua, Masaya y Granada; remoto en toda Latinoamérica.
+- 🎓 **Comunidad:** enseñanza y liderazgo en CS50x Nicaragua.
 
-        self.role = [
-            "Electronic Engineer",
-            "Full Stack Developer",
-            "Machine Learning Engineer",
-            "Linux User",
-            "Open Source"
-        ]
-
-        self.languages = [
-            "Python",
-            "C",
-            "JavaScript",
-            "TypeScript",
-            "SQL"
-        ]
-
-        self.current_focus = [
-            "Artificial Intelligence",
-            "Embedded Systems",
-            "React",
-            "Flutter",
-            "Linux",
-            "Raspberry Pi"
-        ]
-
-    def __str__(self):
-        return "Always Learning."
-
-me = David()
-
-print(me)
+```ts
+const disa11 = {
+  rol: "Ingeniero Electrónico · Full-stack · Móvil · IoT",
+  servicios: [
+    "Desarrollo web",
+    "Aplicaciones móviles",
+    "Desarrollo integral (pedidos, inventario, citas)",
+    "Bots de atención con IA",
+    "Hardware & IoT",
+    "Correos corporativos & servicios TI",
+  ],
+  promesa: "Tu visión, construida con precisión.",
+};
 ```
 
 ---
 
-# 🌌 About Me
-
-<img align="right" width="380" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWF1Y2J4aWtzNGlkbmZwNm9yb2I4d2l4b2JhM2k4NG5tb3p3ZmN6eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0HlNaQ6gWfllcjDO/giphy.gif"/>
-
-🎓 Electronic Engineering
-
-💻 Full Stack Developer
-
-🚀 AI Researcher
-
-🧠 Machine Learning
-
-📱 Flutter
-
-⚛ React
-
-🐧 Linux
-
-⚡ Raspberry Pi
-
-🔬 Embedded Systems
-
-☕ Coffee Lover
-
----
-
-# 🚀 Tech Stack
-
-## Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,dart,java,bash"/>
-
-</p>
-
----
-
-## Frontend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,flutter,html,css,tailwind,sass"/>
-
-</p>
-
----
-
-## Backend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi,firebase,supabase"/>
-
-</p>
-
----
-
-## Databases
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase"/>
-
-</p>
-
----
-
-## DevOps
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=docker,linux,git,github,vercel"/>
-
-</p>
-
----
-
-
-# 🌎 Projects
-
-| Project | Description |
-|----------|-------------|
-| 🚀 DayyaVlogs | Official Website |
-| 🍽️ Sazón Yessi | Official Website |
-| 🏛 Nexus UNI | Institutional Platform |
-| 🤖 AI Predictive Maintenance | Raspberry Pi + TensorFlow |
-| 📱 Flutter IoT Dashboard | Firebase + ESP32 |
-| 🎓 CS50x.ni | Teaching & Leadership |
-
----
-
-# ⚡ Currently Working On
-
-```text
-█████████████████████░░░ 85%
-
-🧠 Artificial Intelligence
-
-██████████████████░░░░░ 70%
-
-📱 Flutter
-
-███████████████████████ 95%
-
-⚛ React
-
-████████████████████░░░ 80%
-
-🐧 Linux
-
-███████████████████░░░░ 75%
-
-🔬 Embedded Systems
-```
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:steven.knauth11@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Disa11">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://disa11.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-00C853?style=for-the-badge"/>
-</a>
-
-</p>
-
----
+## 🛠️ Stack
 
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=Disa11&style=for-the-badge&color=blueviolet)
+**Web y backend**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,postgres,vercel,cloudflare&theme=dark" alt="Next.js, React, TypeScript, Tailwind, Node.js, PostgreSQL, Vercel, Cloudflare"/>
+
+**Móvil, IA y datos**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,tensorflow,firebase,supabase&theme=dark" alt="Flutter, Dart, Python, FastAPI, TensorFlow, Firebase, Supabase"/>
+
+**Hardware y sistemas**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux,docker,git&theme=dark" alt="C, C++, Arduino, Raspberry Pi, Linux, Docker, Git"/>
 
 </div>
 
 ---
 
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué es | Stack |
+| :-- | :-- | :-- |
+| [**Nexus Portal**](https://page.uninexus.lat) | Plataforma web de la comunidad Nexus de la UNI | Next.js · TypeScript · Neon |
+| [**Sazón Yessi**](https://sazonyessi.com) | Sitio web para una creadora de contenido | Next.js · TypeScript · Neon |
+| [**DayyaVlogs**](https://dayyavlogs.com) | Portafolio web de una marca personal UGC | Next.js · Neon · Resend |
+| [**Inventario Inteligente**](https://luban-rosy.vercel.app) | Reconoce equipos con una cámara y una red neuronal, y registra el inventario en la nube | STM32 · TensorFlow · Supabase · Next.js |
+| [**Smart Home App**](https://github.com/Disa11/Smart-Home-flutter-ui-design) | App móvil para controlar el hogar conectado | Flutter · IoT |
+
+👉 Más proyectos, plantillas y herramientas en **[disa11.dev/projects](https://disa11.dev/projects)**.
+
+---
+
+## 📝 Del blog
+
+- [Seguridad de dominio y correo corporativo](https://disa11.dev/blog/seguridad-dominio-correo-corporativo): qué protegen SPF, DKIM, DMARC y DNSSEC.
+- [Todos los artículos →](https://disa11.dev/blog)
+
+---
+
+## 🤝 Hablemos
+
 <div align="center">
 
-## "Technology is best when it brings people together."
+<a href="https://www.instagram.com/dissa_dev/"><img src="https://img.shields.io/badge/Instagram-dissa__dev-d946ef?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/profile.php?id=61597000981444"><img src="https://img.shields.io/badge/Facebook-Disa11-8b5cf6?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.threads.com/@dissa_dev"><img src="https://img.shields.io/badge/Threads-dissa__dev-06b6d4?style=flat-square&logo=threads&logoColor=white" alt="Threads"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=000000"/>
+¿Tienes una idea? **[Cuéntamela en disa11.dev/contact](https://disa11.dev/contact)**: te respondo con una propuesta clara.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06b6d4,50:d946ef,100:8b5cf6&section=footer" alt="" width="100%"/>
 
 </div>
